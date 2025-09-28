@@ -26,8 +26,9 @@ Built with **Spring Boot 3**, **Spring Data JPA**, **PostgreSQL**, **MapStruct**
 ## Run locally
 To start the app, run this command in your terminal:
 
+```bash
 .\mvnw clean spring-boot:run
-
+```
 App will start at: http://localhost:8080
 
 ## Example endpoints
@@ -49,8 +50,9 @@ src/main/java/com/karthik/learningportal
 ## Testing
 To run tests, use:
 
+```bash
 .\mvnw test
-
+```
 ## Roadmap
 - Instructor dashboards
 - Course recommendations
